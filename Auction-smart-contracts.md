@@ -4,40 +4,33 @@ Here you'll find what's the purpose of the Auction smart-contract, how it works,
 
 # Concept
 
-Escrow smart-contracts have the purpose of working alongside PBAs, or Project Bank Accounts implementations. Under a PBA, the main contractor submits its progress payment to the client under the main contract showing a breakdown of payments to each of the suppliers. Once approved, the client pays the total amount of the progress payment into the PBA, and payment is then made out of the PBA to each of the suppliers with the dual agreement of the client and main contractor
+The purpose of an open and transparent auction bidding system for procurement, is to enable more efficient, permissive and accountable management. 
 
+By automating auctions on a public-ledger, it’s possible to easily follow the outcome of who won each bid and the associated work that will be done, as well as payments and any associated timestamps.
 
-## Why smart-contracts for Auctions (and PBAs)?
+## Why smart-contracts for Auctions?
 
-Smart contracts can embed funds into a contract which will protect contractors, subcontractors and other supply chain members from insolvency and could automate the (currently manually administered) principles of payment under a PBA, increasing efficiency, decreasing payout time, and minimizing risk of fraud, back-office costs and operational risks. 
+The idea is to allow clients to deploy Auction smart-contracts so that approved companies in the ListBid smart-contract can bid in workpackages (quantities, milestones, payments conditions), represented by the WorkPackage smart-contract. When a bid is accepted by the client, information gets automatically recorded in a Procurement smart-contract that is only accessible by the client and validators (government agencies, insurers, or any other accepted third-party). This helps to:
 
-The crowdfunding smart-contracts allow to:
-
-The escrow smart-contracts will be the simplest to develop, as its purpose is to:
-
-1. Automate payments to companies (suppliers, contractors, sub-contractors, etc).
+1. Make bidding transparent between agents (suppliers, contractors, sub-contractors, etc).
 2. Automatic calculate pay rates and pay dates, upon agreed milestones completion.
 3. Audit any party that is withholding funds easily and efficiently. 
 
-By distributing the payments capabilities to a funded smart-contract, it is possible to make the entire process considerably more transparent, quicker and easy to check by all involved parties. 
+By distributing the fund management capabilities to a smart-contract, it is possible to make the entire process considerably more transparent, quicker and easy to check by all involved parties. 
 
 # Workflow
 
-![](https://user-images.githubusercontent.com/25055383/59967081-60ac3700-951d-11e9-802f-b70d2597a611.png)
+![](https://user-images.githubusercontent.com/25055383/59967307-137d9480-9520-11e9-97b0-6b573d6ff097.png)
 
-## How Crowdsale smart-contracts work?
+## How Auction smart-contracts work?
 
-In our proposed solution, a client (owner address) would create a token smart-contract, which would work as “shares” or “representations of the money given to complete a milestone”. After the approvals are put in place, a whitelist smart-contract can be created to allow for previously approved addresses to participate on the crowdsale. This means some companies (project financers, investors, contractors, etc) might be able to participate in different stages of funding, for example, depending on the client needs. 
-
-When a company participates, tokens are issued. Those said tokens can be destroyed or given utility, depending on the purpose of the crowdsale. For example, tokens can enable companies to vote within how the money is being used. Or they can be traded back for money in the future, as it happens with regular shares. Depending on the purpose and goals of each client and milestone, token-utility can be adjusted.
-
-In the below above, after the token, whitelist and crowdsale contracts (milestone 1 and milestone 2) are created, company A participates in the initial milestone funding, while company B participates in the second milestone funding. 
+As explained on the proposal, smart-contracts will authenticate and validate transactions on its network real-time with full traceability of who does what and when. In addition to reducing contract execution related disputes, which is very common in the construction industry, this would also reduce costs associated with administration of procurement and instantly generate electronic documents in contrast to the traditional process which includes the use of hard copies of documentation and authentication by third party. 
 
 # Technology 
 
-![](https://user-images.githubusercontent.com/25055383/59967131-fa73e400-951d-11e9-9ef4-b6ea6c8b8b1f.png)
+![](https://user-images.githubusercontent.com/25055383/59967379-e5e51b00-9520-11e9-87a0-67dde2bfb4fd.png)
 
-## How to develop an interface for Crowdsales?
+## How to develop an interface for Acutions?
 
 (Rui bit)
 
@@ -45,6 +38,6 @@ In the below above, after the token, whitelist and crowdsale contracts (mileston
 
 (image)
 
-## Connecting the Crowdsale interface with Ethereum?
+## Connecting the Auction interface with Ethereum?
 
 (Rui bit)
