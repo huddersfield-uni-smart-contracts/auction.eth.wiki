@@ -20,7 +20,7 @@ By distributing the fund management capabilities to a smart-contract, it is poss
 
 # Workflow
 
-![](https://user-images.githubusercontent.com/25055383/59967307-137d9480-9520-11e9-97b0-6b573d6ff097.png)
+![](https://user-images.githubusercontent.com/25055383/59967507-b59e7c00-9522-11e9-994f-257a682c47fc.png)
 
 ## How Auction smart-contracts work?
 
